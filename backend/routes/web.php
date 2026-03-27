@@ -6,6 +6,6 @@ Route::get('/', function () {
     return view('welcome');
 });
 
-Route::get('/api', function(){
-    return "ola otário";
+Route::get('/api/download', function(){
+    return "ola otáriooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo";
 });
